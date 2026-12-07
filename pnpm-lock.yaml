@@ -95,8 +95,8 @@ importers:
         specifier: ^2.3.0
         version: 2.3.0
       mezon-sdk:
-        specifier: ^2.8.57
-        version: 2.8.57(ts-node@10.9.2(@types/node@22.20.1)(typescript@5.6.3))
+        specifier: ^2.8.68
+        version: 2.8.68(ts-node@10.9.2(@types/node@22.20.1)(typescript@5.6.3))
       ms:
         specifier: ^2.1.3
         version: 2.1.3
@@ -4103,8 +4103,8 @@ packages:
     resolution: {integrity: sha512-iclAHeNqNm68zFtnZ0e+1L2yUIdvzNoauKU4WBA3VvH/vPFieF7qfRlwUZU+DA9P9bPXIS90ulxoUoCH23sV2w==}
     engines: {node: '>= 0.6'}
 
-  mezon-sdk@2.8.57:
-    resolution: {integrity: sha512-o00ehg9dku0bh8sdeeSJe76ubr+uMiG3OOsSDM9FJzApeZNr/ZHsp+YZBIfB2Ngr3rPXUbkSVIdINMEqG4Us/Q==}
+  mezon-sdk@2.8.68:
+    resolution: {integrity: sha512-6cSgqVXj8vWM/JJivKQu2DVuLwGCRgJmWcpNXvNwTnM3KrFJ5YoiRJTIKseCNZ0KGYuFFViNQsl4o53aTVog7A==}
 
   micromatch@3.1.10:
     resolution: {integrity: sha512-MWikgl9n9M3w+bpsY3He8L+w9eF9338xRl8IAO5viDizwSzziFEyUzo2xrrloB64ADbTf8uA8vRqqttDTOmccg==}
@@ -10497,7 +10497,7 @@ snapshots:
 
   methods@1.1.2: {}
 
-  mezon-sdk@2.8.57(ts-node@10.9.2(@types/node@22.20.1)(typescript@5.6.3)):
+  mezon-sdk@2.8.68(ts-node@10.9.2(@types/node@22.20.1)(typescript@5.6.3)):
     dependencies:
       '@types/ws': 8.18.1
       base64-arraybuffer: 1.0.2
